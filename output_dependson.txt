@@ -1,0 +1,2 @@
+app_server-joaquim = "i-0d10aa210dc5f38db"
+s3_bucket_name = "my-data-bucket-joaquim"
